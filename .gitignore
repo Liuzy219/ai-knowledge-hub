@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Vector database
+chroma_db/
+
+# Database
+*.db
+
+# Logs
+*.log
