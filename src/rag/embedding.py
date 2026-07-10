@@ -11,4 +11,8 @@ model = SentenceTransformer("BAAI/bge-small-zh-v1.5")
 
 def embed_text(text: str):
     vector = model.encode(text)
-    return vector.tolist()  # Convert numpy array to list for easier handling
+    return vector.tolist()
+
+def embed_texts(texts:list[str]):
+    vectors = model.encode(texts)
+    return vectors.tolist()

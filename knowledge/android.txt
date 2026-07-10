@@ -2,8 +2,7 @@ Android 是 Google 开发的移动操作系统。
 
 Android 应用主要使用 Kotlin 和 Java 开发。
 
-Android 四大组件包括：
-Activity
+Android 四大组件包括：Activity
 Service
 BroadcastReceiver
 ContentProvider
